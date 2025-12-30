@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Offline Translator</h2>
+    
+    <div class="input-group">
+      <textarea id="input-text" placeholder="Enter text to translate..."></textarea>
+    </div>
+    
+    <div class="actions">
+      <button id="translate-btn">Translate</button>
+      <button id="immersive-btn" style="margin-top: 8px; background: #34A853;">Immersive Translate (Page)</button>
+    </div>
+
+    <div class="output-group">
+      <div id="output-text" class="output-area"></div>
+    </div>
+
+    <div class="history-section">
+      <h3>History</h3>
+      <ul id="history-list"></ul>
+    </div>
+  </div>
+  <script src="../utils/textProcessor.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
